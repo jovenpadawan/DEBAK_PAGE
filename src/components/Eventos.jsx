@@ -157,7 +157,7 @@ const dataEventos = {
         date:'Desde el 03 de diciembre, 2026',
         location:'Quito',
         tag:'Social',
-        detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Abierto para todas las edades!.'
+        detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Reserva ya en la app MiQuito!.'
       },
       {
         title:'Ascenso de Danes Nacionales y Kukkiwon',
