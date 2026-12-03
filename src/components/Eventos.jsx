@@ -150,6 +150,16 @@ const dataEventos = {
     titulo: 'Eventos Sociales',
     items: [
       {
+        title:'Debak TKD x Quitopía',
+        featured: true,
+        description:'Nuestro compromiso con la sociedad no se detiene, es por ello que DEBAK TKD, en conjunto con QUITOPÍA, pone a disposición de toda la ciudadanía de Quito clases de Defensa Personal y Taekwondo. Buscamos seguir creando personas íntegras para beneficiar a la sociedad de Quito, promoviendo la disciplina de Taekwondo para causar un impacto positivo en la vida de las personas de cualquier edad.',
+        image:'./imagenes/eventos/quitopiaxDebak.jpeg',
+        date:'Desde el 03 de diciembre, 2026',
+        location:'Quito',
+        tag:'Social',
+        detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Abierto para todas las edades!.'
+      },
+      {
         title:'Ascenso de Danes Nacionales y Kukkiwon',
         description:'Nuestro director Jimmy Bolaños participó como examinador oficial en el Curso de Examinación de Danes realizado en la ciudad de Otavalo.',
         image:'./imagenes/eventos/examinacionDanes.jpeg',
@@ -329,7 +339,7 @@ export default function Eventos() {
           {seccionActual.items.map((event, index) => (
             <article 
               key={`${event.title}-${index}`} 
-              className="event-card-horizontal" 
+              className={`event-card-horizontal${event.featured ? ' event-card-featured' : ''}`} 
               onClick={() => setSelected(event)}
               style={{ cursor: 'pointer' }}
             >

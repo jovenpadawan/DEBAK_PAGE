@@ -56,6 +56,15 @@
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
+.event-card-featured {
+  grid-column: 1 / -1;
+}
+
+.event-card-featured .event-card-img-left {
+  width: 50%;
+  min-width: 50%;
+}
+
 .event-card-horizontal:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.09);
@@ -169,6 +178,10 @@
   .event-card-img-left {
     width: 100%;
     height: 180px;
+    min-width: 100%;
+  }
+  .event-card-featured .event-card-img-left {
+    width: 100%;
     min-width: 100%;
   }
 }
