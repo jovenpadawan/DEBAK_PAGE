@@ -194,7 +194,7 @@ const dataEventos = {
       {
         title:'Entrenamiento en Pedro Vicente Maldonado',
         featured: false,
-        description:'Nuestro director Jimmy Bolaños asistió a Pedro Vicente Maldonado para impartir una clase de refuerzo de la modalidad de Poomsae gracias a la apertura del profesor Jorge Rojas, el encargado de Pedro Vicente Maldonado.',
+        description:'Nuestro director Jimmy Bolaños asistió a Pedro Vicente Maldonado para impartir una clase de refuerzo de la modalidad de Poomsae gracias a la apertura del profesor Jorge Rojas, encargado del Cantón Pedro Vicente Maldonado.',
         image:'./imagenes/eventos/treinoPedroVicente.jpeg',
         date:'17 de diciembre, 2026',
         location:'Pedro Vicente Maldonado',
