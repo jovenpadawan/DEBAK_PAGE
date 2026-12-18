@@ -86,6 +86,16 @@ export default function Header() {
               EVENTOS
             </button>
             <ul className="submenu">
+               <li>
+                <NavLink 
+                  to="/eventos" 
+                  state={{ categoria: 'reconocimientos' }} 
+                  className={({ isActive }) => isActive && location.state?.categoria === 'reconocimientos' ? 'menu-link active-link' : 'menu-link'} 
+                  onClick={closeMenu}
+                >
+                  RECONOCIMIENTOS
+                </NavLink>
+              </li>
               <li>
                 <NavLink 
                   to="/eventos" 

@@ -10,13 +10,31 @@ const dataEventos = {
     titulo: 'Reconocimientos',
     items: [
       {
+        title: 'Gala de Premiación de Pichincha',
+        description: 'Nuestros deportistas fueron premiados en la Asociaón de Taekwondo de Pichincha por su destacada participación en los Juegos Nacionales Pre-juveniles y los Juegos Nacionales de Menores.',
+        image: './imagenes/eventos/premiacionPichincha.jpeg',
+        date: '17 de diciembre, 2026',
+        location: 'Quito',
+        tag: 'Premiación',
+        detalles: 'Nuestros deportistas Zoe Celi, Gabriel Ruíz, Julieta Grisales, Emilio Ayala y Juan Puente obtuvieron un reconocimiento por los logros que alcanzaron en los Juegos Nacionales 2026.' 
+      },
+      {
+        title: 'Premio Medardo Salazar V.',
+        description: 'Nuestro profesor Marcelo Prado ha sido distinguido con el premio Medardo Salazar V., premio de reciente creación, convirtiéndose en el primero en recibir este reconocimiento.',
+        image: './imagenes/eventos/premioMarcelo.jpeg',
+        date: '12 de diciembre, 2026',
+        location: 'Portoviejo',
+        tag: 'Premiación',
+        detalles: 'Este premio se le ha otorgado para reconocer la trayectoria profesional de Marcelo Prado.'
+      },
+      {
         title: 'Mejores deportistas Avanzados',
-        description: 'En reconocimiento de los logros que los deportistas de nivel avanzado alcanzaron durante este año, se realizó una gala de premiación para entregar los premios a cada uno de los atletas de la disiplina del Taekwondo.',
+        description: 'En reconocimiento de los logros que los deportistas de nivel avanzado alcanzaron durante este año, se realizó una gala de premiación para entregar los premios a cada uno de los atletas de la disiplina del Taekwondo. Además, nuestro director recibió una premiación como mejor entrenador del Ecuador.',
         image: './imagenes/eventos/mejoresDeportistasAvanzados.jpeg',
         date: '12 de diciembre, 2026',
         location: 'Portoviejo',
         tag: 'Premiación',
-        detalles: 'Entre nuestros deportistas premiados, encontramos a: Arantxa Marcano, Emiliano Herrera, Andy Almeida, David Obando, Mariángel Madrid, Julieta Grisales, Bryan Valdez, Leonardo Obando, Milena Bonifaz y César Ortuño. Deportistas que durante todo el año deportivo demostraron sus capacidades y nivel deportivo.'
+        detalles: 'Entre nuestros deportistas premiados, encontramos a: Iván Marcano, Zoe Celi, Emilio Ayala, Juan Puente, Charlotte Campusano y Jairo Vizuete. Deportistas que durante todo el año deportivo demostraron sus capacidades y nivel deportivo.'
       },
       {
         title: 'Mejores deportistas Novatos e Intermedios',
@@ -26,6 +44,36 @@ const dataEventos = {
         location: 'Portoviejo',
         tag: 'Premiación',
         detalles: 'Entre nuestros deportistas premiados, encontramos a: Arantxa Marcano, Emiliano Herrera, Andy Almeida, David Obando, Mariángel Madrid, Julieta Grisales, Bryan Valdez, Leonardo Obando, Milena Bonifaz y César Ortuño. Deportistas que durante todo el año deportivo demostraron sus capacidades y nivel deportivo.'
+      },
+      { 
+        title: 'Mejor Club 2025',
+        description: 'Debak TKD fue reconocido como el tercer mejor club del año 2025 como Club Formativo y el segundo mejor como Club de Alto Rendimiento, gracias al esfuerzo y dedicación que nuestros deportistas ponen en el tatami y en cada una de las competencias a las que asisten.',
+        image: './imagenes/eventos/mejor2025.png',
+        date:'18 de diciembre, 2025',
+        location: 'Pichincha',
+        tag: 'Premiación',
+        detalles: 'Una vez más nos coronamos como uno de los mejores clubes de Taekwondo en Pichincha.'
+      },
+      { 
+        title: 'Mejores de Pichincha',
+        description: 'Durante nuestra trayectoria, Debak TKD ha sido reconocido como mejor club de la provincia desde el 2017 hasta el 2024, estando siempre entre el primer y segundo puesto tanto como Club Formativo como también Club de Alto Rendimiento.',
+        image: './imagenes/eventos/mejoresDePic.png',
+        location: 'Pichincha',
+        tag: 'Premiación',
+        detalles: 'Estos reconocimientos son muestra de el nivel de excelencia que mantenemos como club, demostranto siempre nuestro compromiso con formar deportistas y personas de calidad.'
+      }
+    ]
+  },
+  ascensos: {
+    titulo: 'Ascensos',
+    items: [
+      {
+        title: 'Ascenso de junio 2026',
+        description: 'En el Coliseo del Colegio de Liga se llevó a cabo la ceremonia de ascenso de cinturones de nuestros deportistas..',
+        image: './imagenes/eventos/ascensoJunio2026.jpeg',
+        date: 'Junio, 2026',
+        tag: 'Ascenso',
+        detalles:'Contamos con la presencia de varias autoridades deportivas'
       }
     ]
   },
@@ -186,7 +234,6 @@ const dataEventos = {
         featured: true,
         description:'Nuestro compromiso con la sociedad no se detiene, es por ello que DEBAK TKD, en conjunto con QUITOPÍA, pone a disposición de toda la ciudadanía de Quito clases de Defensa Personal y Taekwondo. Buscamos seguir creando personas íntegras para beneficiar a la sociedad de Quito, promoviendo la disciplina de Taekwondo para causar un impacto positivo en la vida de las personas de cualquier edad.',
         image:'./imagenes/eventos/quitopiaxDebak.jpeg',
-        date:'Desde el 03 de diciembre, 2026',
         location:'Quito',
         tag:'Social',
         detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Reserva ya en la app Mi Quito!.'
@@ -346,7 +393,7 @@ export default function Eventos() {
 
   return (
     <>
-      <SeoOptimization title="Eventos" description="Descubre los reconocimientos, eventos deportivos, sociales y de promoción del club DEBAK TKD." />
+      <SeoOptimization title="Eventos" description="Descubre los ascensos, reconocimientos, eventos deportivos, sociales y de promoción del club DEBAK TKD." />
       <Header />
       <main style={{ paddingBottom: '5rem' }}>
         
@@ -362,6 +409,12 @@ export default function Eventos() {
             onClick={() => seleccionarCategoria('reconocimientos')}
           >
             Reconocimientos
+          </button>
+          <button 
+            className={`nav-tag-btn ${categoriaActiva === 'ascensos' ? 'active' : ''}`}
+            onClick={() => seleccionarCategoria('ascensos')}
+          >
+            Ascensos
           </button>
           <button 
             className={`nav-tag-btn ${categoriaActiva === 'deportivos' ? 'active' : ''}`}
@@ -391,7 +444,9 @@ export default function Eventos() {
               onClick={() => setSelected(event)}
               style={{ cursor: 'pointer' }}
             >
-              <img src={event.image} alt={event.title} className="event-card-img-left" />
+              {event.image && (
+                <img src={event.image} alt={event.title} className="event-card-img-left" />
+              )}
               <div className="event-card-body">
                 <div className="event-card-meta">
                   {[
