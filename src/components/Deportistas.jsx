@@ -10,18 +10,18 @@ export default function Deportistas() {
   const athletes = [
     {
       name: "Julieta Grisales",
-      rank: "Cinturón azul-rojo.",
+      rank: "Cinturón rojo.",
       level: "intermedio",
       image: "./imagenes/deportistas/chuletaGrisales.jpg",
-      achievements: ["Múltiple medallista de Juegos Nacionales de Menores.", "Campeona del Interescolar de Taekwondo 2026.", "Bronce Poomsae del Patu12 2026."]
+      achievements: ["Mejor deportistas del Ecuador, año 2026","Múltiple medallista de Juegos Nacionales de Menores.", "Campeona del Interescolar de Taekwondo 2026.", "Bronce Poomsae del Patu12 2026."]
     },
     {
       name: "Mariangel Madrid",
-      rank: "Cinturón azul.",
+      rank: "Cinturón azul-rojo.",
       level: "intermedio",
-      image: "./imagenes/deportistas/mariMadrid.png",
+      image: "./imagenes/deportistas/mariMadrid.jpeg",
       courses: ["Entrenamiento físico", "Técnica de patadas"],
-      achievements: ["Campeona del Intercolegial de Taekwondo 2026.", "Campeona Kyorugui y Bronce Poomsae en el I Campeonato Nacional Interclubes Manabí 2026.", "Integrante del equipo de Juegos Nacionales 2026."]
+      achievements: ["Mejor deportistas del Ecuador, año 2026.", "Mejor deportista de Pichincha, año 2025.", "Campeona del Intercolegial de Taekwondo 2026.", "Integrante del equipo de Juegos Nacionales 2026."]
     },
     {
       name: "Bryan Valdez",
@@ -32,42 +32,42 @@ export default function Deportistas() {
     },
     {
       name: "María López",
-      rank: "Cinturón verde.",
+      rank: "Cinturón verde-azul.",
       level: "intermedio",
       image: "./imagenes/deportistas/mariaEduarda.jpg",
-      achievements: ["Vicecampeona del I Campeonato Nacional Interclubes Manabí 2026.", "Mejor deportista de Pichincha en su categoría 2025."]
+      achievements: ["Vicecampeona del I Campeonato Nacional Interclubes Manabí 2026.", "Mejor deportista de Pichincha, año 2025."]
     },
     {
       name: "Adrián Martínez",
-      rank: "Cinturón azul-rojo.",
+      rank: "Cinturón rojo.",
       level: "intermedio",
       image: "./imagenes/deportistas/adrianMartinez.jpg",
       achievements: ["Múltiple medallista del Open Cintas de Color 2026.", "Campeón del Interescolar de Taekwondo 2026.", "Bronce Poomsae del Patu12 2026."]
     },
     {
       name: "Martín Moreno",
-      rank: "Cinturón azul-rojo.",
+      rank: "Cinturón rojo.",
       level: "intermedio",
       image: "./imagenes/deportistas/martinMoreno.jpg",
       achievements: ["Subcampeón Kyorugui del Patu12 2026."]
     },
     {
       name: "Joaquín Moreno",
-      rank: "Cinturón azul-rojo.",
+      rank: "Cinturón rojo.",
       level: "intermedio",
       image: "./imagenes/deportistas/joacoMoreno.jpg",
       achievements: ["Campeón del Interescolar de Taekwondo 2026."]
     },
     {
       name: "David Obando",
-      rank: "Cinturón verde.",
+      rank: "Cinturón azul.",
       level: "intermedio",
       image: "./imagenes/deportistas/davidObando.jpg",
-      achievements: ["Múltiple medalllista del Open Cintas de Color 2026.", "Múltiple medallista nacional.", "Campeón Poomsae y Bronce Kyorugui del Patu12 2026."]
+      achievements: ["Mejor deportistas del Ecuador, año 2026.", "Múltiple medalllista del Open Cintas de Color 2026.", "Múltiple medallista nacional.", "Campeón Poomsae y Bronce Kyorugui del Patu12 2026."]
     },
     {
       name: "Leonardo Obando",
-      rank: "Cinturón verde.",
+      rank: "Cinturón verde-azul.",
       level: "intermedio",
       image: "./imagenes/deportistas/leoObando.jpg",
       achievements: ["Medallista panamericano del Campeonato Panamericano Infantil.", "Campeón Kyorugui del Campeonato Nacional Infantil Quito 2026."]
@@ -81,7 +81,7 @@ export default function Deportistas() {
     },
     {
       name: "Emilio Ayala",
-      rank: "Cinturón negro, 1er DAN Kukkiwon.",
+      rank: "Cinturón negro, 2do DAN Kukkiwon.",
       level: "avanzado",
       image: "./imagenes/deportistas/emilioAyala.jpg",
       achievements: ["Múltiple medallista de Juegos Nacionales de Menores.", "Seleccionado provincial.", "Medallista de Juegos Nacionales Estudiantiles.", "Representante de Ecuador en la President Cup 2025.", "Integrante del equipo de Juegos Nacionales 2026."]
@@ -130,7 +130,7 @@ export default function Deportistas() {
     },
     {
       name: "Arantxa Marcano",
-      rank: "Cinturón azul-rojo.",
+      rank: "Cinturón rojo.",
       level: "intermedio",
       image: "./imagenes/deportistas/arantxaMarcano.jpg",
       achievements: ["Campeona Panamericana y mejor deportista del campeonato Panamericano Infantil.", "Bronce en Patu12 2026.", "Bronce en el Campeonato Nacional Infantil Quito 2026.", "Bronce II Ecuador Challenger 2026."]
@@ -141,6 +141,20 @@ export default function Deportistas() {
       level: "intermedio",
       image: "./imagenes/deportistas/emilianoHerrera.jpeg",
       achievements: ["Medalla de plata en el Campeonato Panamericano Infantil.", "Medalla de bronce del Campeonato Nacional de Combate."]
+    },
+    {
+      name: "Miguel Ortuño",
+      rank: "Cinturón verde.",
+      level: "intermedio",
+      image: "./imagenes/deportistas/miguelOrtuño.jpeg",
+      achievements: ["Mejor deportista del Ecuador, año 2026.", "Campeón Poomsae del Open Cintas de Colores 2026."]
+    },
+    {
+      name:"Milena Bonifaz",
+      rank: "Cinturón verde-azul.",
+      level: "intermedio",
+      image: "./imagenes/deportistas/milenaBonifaz.jpeg",
+      achievements: ["Mejor deportista del Ecuador, año 2026.", "Bronce en el XIX Rumiñahui Open 2026."]
     },
     {
       name: "Estefany Barrera",

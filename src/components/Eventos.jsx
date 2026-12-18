@@ -6,9 +6,41 @@ import SeoOptimization from './SeoOptimization';
 import './estilos/styles.css';
 
 const dataEventos = {
+  reconocimientos: {
+    titulo: 'Reconocimientos',
+    items: [
+      {
+        title: 'Mejores deportistas Avanzados',
+        description: 'En reconocimiento de los logros que los deportistas de nivel avanzado alcanzaron durante este año, se realizó una gala de premiación para entregar los premios a cada uno de los atletas de la disiplina del Taekwondo.',
+        image: './imagenes/eventos/mejoresDeportistasAvanzados.jpeg',
+        date: '12 de diciembre, 2026',
+        location: 'Portoviejo',
+        tag: 'Premiación',
+        detalles: 'Entre nuestros deportistas premiados, encontramos a: Arantxa Marcano, Emiliano Herrera, Andy Almeida, David Obando, Mariángel Madrid, Julieta Grisales, Bryan Valdez, Leonardo Obando, Milena Bonifaz y César Ortuño. Deportistas que durante todo el año deportivo demostraron sus capacidades y nivel deportivo.'
+      },
+      {
+        title: 'Mejores deportistas Novatos e Intermedios',
+        description: 'Se premió a los deportistas de las categorías Novatos e Intermedios que ganaron entre dos y tres Ecuador Challenger, reconociendo su esfuerzo, constancia y dedicación durante el año 2026.',
+        image: './imagenes/eventos/mejoresDeportistasNovatos.jpeg',
+        date: '11 de diciembre, 2026',
+        location: 'Portoviejo',
+        tag: 'Premiación',
+        detalles: 'Entre nuestros deportistas premiados, encontramos a: Arantxa Marcano, Emiliano Herrera, Andy Almeida, David Obando, Mariángel Madrid, Julieta Grisales, Bryan Valdez, Leonardo Obando, Milena Bonifaz y César Ortuño. Deportistas que durante todo el año deportivo demostraron sus capacidades y nivel deportivo.'
+      }
+    ]
+  },
   deportivos: {
     titulo: 'Eventos Deportivos',
     items: [
+      {
+        title: 'III Ecuador Challenger 2026',
+        description: 'Debak cierra con broche de oro asistiendo al último challenger del año, donde los deportistas demostraron cuánto han crecido deportivamente y cuánto han pulido sus habilidades. Todos tuvieron excelentes resultados en las modalidades de poomsae, freestyle y combate y con orgullo dejaron en alto el nombre de Debak TKD.',
+        image: './imagenes/eventos/iiiEcuadorChallenger2026.jpeg',
+        date: '11 de diciembre, 2026',
+        location: 'Portoviejo',
+        tag: 'Deportivo',
+        detalles: 'Nuetros deportistas demostraron su nivel al haber participado en nuevas categorías con edades 2027, representando la excelencia que nos representa como institución deportiva.'
+      },
       {
         title: 'XIX Rumiñahui Open 2026',
         description: 'El Club de Alto Rendimiento DEBAK TKD demuestra su compromiso, esfuerzo y excelencia deportiva, alcanzando el título de campeones en esta gran competencia gracias al espíritu deportivo de nuestros deportistas.',
@@ -157,7 +189,17 @@ const dataEventos = {
         date:'Desde el 03 de diciembre, 2026',
         location:'Quito',
         tag:'Social',
-        detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Reserva ya en la app MiQuito!.'
+        detalles:'Un espacio para aprender, retarte, hacer amigos y conocer nuevas artes. ¡Reserva ya en la app Mi Quito!.'
+      },
+      {
+        title:'Entrenamiento en Pedro Vicente Maldonado',
+        featured: false,
+        description:'Nuestro director Jimmy Bolaños asistió a Pedro Vicente Maldonado para impartir una clase de refuerzo de la modalidad de Poomsae gracias a la apertura del profesor Jorge Rojas, el encargado de Pedro Vicente Maldonado.',
+        image:'./imagenes/eventos/treinoPedroVicente.jpeg',
+        date:'17 de diciembre, 2026',
+        location:'Pedro Vicente Maldonado',
+        tag:'Social',
+        detalles:'Compartió sus conocimientos acerca del Poomsae con los deportistas del Cantón, ayudándolos a seguir avanzando en el deporte.'
       },
       {
         title:'Ascenso de Danes Nacionales y Kukkiwon',
@@ -290,7 +332,7 @@ const dataEventos = {
 export default function Eventos() {
   const location = useLocation();
   const navigate = useNavigate();
-  const categoriaActiva = location.state?.categoria || 'deportivos';
+  const categoriaActiva = location.state?.categoria || 'reconocimientos';
   const [selected, setSelected] = useState(null);
 
   const seleccionarCategoria = (categoria) => {
@@ -304,7 +346,7 @@ export default function Eventos() {
 
   return (
     <>
-      <SeoOptimization title="Eventos" description="Descubre los eventos deportivos, sociales y de promoción del club DEBAK TKD." />
+      <SeoOptimization title="Eventos" description="Descubre los reconocimientos, eventos deportivos, sociales y de promoción del club DEBAK TKD." />
       <Header />
       <main style={{ paddingBottom: '5rem' }}>
         
@@ -315,6 +357,12 @@ export default function Eventos() {
         </section>
 
         <nav className="event-navigation">
+          <button 
+            className={`nav-tag-btn ${categoriaActiva === 'reconocimientos' ? 'active' : ''}`}
+            onClick={() => seleccionarCategoria('reconocimientos')}
+          >
+            Reconocimientos
+          </button>
           <button 
             className={`nav-tag-btn ${categoriaActiva === 'deportivos' ? 'active' : ''}`}
             onClick={() => seleccionarCategoria('deportivos')}
@@ -346,11 +394,16 @@ export default function Eventos() {
               <img src={event.image} alt={event.title} className="event-card-img-left" />
               <div className="event-card-body">
                 <div className="event-card-meta">
-                  <span>{event.date}</span>
-                  <span>•</span>
-                  <span>{event.location}</span>
-                  <span>•</span>
-                  <span className="event-card-tag-box">{event.tag}</span>
+                  {[
+                    event.date && { value: event.date },
+                    event.location && { value: event.location },
+                    event.tag && { value: event.tag, isTag: true }
+                  ].filter(Boolean).map(({ value, isTag }, detailIndex) => (
+                    <span key={`${value}-${detailIndex}`}>
+                      {detailIndex > 0 && ' • '}
+                      {isTag ? <span className="event-card-tag-box">{value}</span> : value}
+                    </span>
+                  ))}
                 </div>
                 <h2>{event.title}</h2>
                 <p>{event.description}</p>
@@ -372,8 +425,11 @@ export default function Eventos() {
         {selected && (
           <Modal onClose={() => setSelected(null)}>
             <h2>{selected.title}</h2>
-            <p style={{ fontWeight: '600', color: '#1e293b', marginTop: '0.6rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span className="event-card-tag-box">{selected.tag}</span> — {selected.date} en {selected.location}
+            <p style={{ fontWeight: '600', color: '#1e293b', marginTop: '0.6rem', display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+              <span className="event-card-tag-box">{selected.tag}</span>
+              {(selected.date || selected.location) && (
+                <span>— {[selected.date, selected.location].filter(Boolean).join(' en ')}</span>
+              )}
             </p>
             <hr style={{ margin: '1rem 0', border: 'none', borderTop: '1px solid #e2e8f0' }} />
             <p style={{ color: '#1e293b', lineHeight: '1.6' }}>{selected.description}</p>

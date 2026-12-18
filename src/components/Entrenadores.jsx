@@ -19,7 +19,7 @@ export default function Entrenadores() {
     {
       name: "Rodneey Quisnia",
       role: "Departamento Administrativo",
-      image: "./imagenes/entrenadores/rodneeyQuisniaInstitucional.jpg",
+      image: "./imagenes/entrenadores/rodneeyQuisniaInstitucional.jpeg",
       miniImage: "./imagenes/entrenadores/rodneeyQuisniaInstitucional.jpg",
       tasks: ["Facturación.", "Gestión de GAL Provincial, Nacional e Internacional.", "Inscripción en eventos Provincial, Nacional e Internacional."],
       courses: ["Capacitación en gestión administrativa."]
@@ -92,7 +92,7 @@ export default function Entrenadores() {
       name: "Santiago Llaguno",
       range: "1er DAN Nacional y 1er DAN Kukkiwon.",
       role: "Director de la sede Tumbaco.",
-      image: "./imagenes/entrenadores/santiLlaguno.jpg",
+      image: "./imagenes/entrenadores/santiLlaguno.jpeg",
       miniImage: "./imagenes/entrenadores/santiLlagunoMini.jpg",
       courses: ["Acreditación de entrenadores Provincial y Nacional 2026.", "Capacitación en entrenamiento personal y deportivo."],
       achievements: ["Subcampeón del II PAN AM SERIES PATU 12 – “Sueños Olímpicos” Ecuador 2026.", "Medalla de bronce en el Ranking Mundial G2 Riobamba 2024", "Múltiple medallista nacional."]
