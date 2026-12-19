@@ -96,6 +96,16 @@ export default function Header() {
                   RECONOCIMIENTOS
                 </NavLink>
               </li>
+               <li>
+                <NavLink 
+                  to="/eventos" 
+                  state={{ categoria: 'ascensos' }} 
+                  className={({ isActive }) => isActive && location.state?.categoria === 'ascensos' ? 'menu-link active-link' : 'menu-link'} 
+                  onClick={closeMenu}
+                >
+                  ASCENSOS
+                </NavLink>
+              </li>
               <li>
                 <NavLink 
                   to="/eventos" 

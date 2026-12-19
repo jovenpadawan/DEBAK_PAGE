@@ -47,7 +47,7 @@ const dataEventos = {
       },
       { 
         title: 'Mejor Club 2025',
-        description: 'Debak TKD fue reconocido como el tercer mejor club del año 2025 como Club Formativo y el segundo mejor como Club de Alto Rendimiento, gracias al esfuerzo y dedicación que nuestros deportistas ponen en el tatami y en cada una de las competencias a las que asisten.',
+        description: 'Debak TKD fue reconocido como el segundo mejor club del año 2025 como Club de Alto Rendimiento y el tercero mejor como Club Formativo, gracias al esfuerzo y dedicación que nuestros deportistas ponen en el tatami y en cada una de las competencias a las que asisten.',
         image: './imagenes/eventos/mejor2025.png',
         date:'18 de diciembre, 2025',
         location: 'Pichincha',
@@ -65,15 +65,16 @@ const dataEventos = {
     ]
   },
   ascensos: {
-    titulo: 'Ascensos',
+    titulo: 'Ceremonias de Ascensos',
     items: [
       {
         title: 'Ascenso de junio 2026',
-        description: 'En el Coliseo del Colegio de Liga se llevó a cabo la ceremonia de ascenso de cinturones de nuestros deportistas..',
+        description: 'En el Coliseo del Colegio de Liga se llevó a cabo la ceremonia de ascenso de cinturones de nuestros deportistas.',
         image: './imagenes/eventos/ascensoJunio2026.jpeg',
         date: 'Junio, 2026',
+        location:'Quito',
         tag: 'Ascenso',
-        detalles:'Contamos con la presencia de varias autoridades deportivas'
+        detalles:'Contamos con la presencia de varias autoridades deportivas tanto del Colegio de Liga como de la Federación Ecuatoriana de Taekwondo.'
       }
     ]
   },
